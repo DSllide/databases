@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1056" height="565" viewBox="0 0 1056 565" role="img">
+<title>Реляційна схема college</title>
+<rect width="1056" height="565" rx="18" fill="#f4f7fb"/>
+<text x="56" y="39" font-size="24" font-weight="700" fill="#142235" font-family="Segoe UI, sans-serif">Реляційна схема college</text>
+<text x="56" y="64" font-size="14" fill="#465266" font-family="Segoe UI, sans-serif">PK — первинний ключ · FK — зовнішній ключ · UQ — унікальність</text>
+<rect x="56" y="90" width="240" height="119" rx="9" fill="#fff" stroke="#bdcada"/>
+<rect x="56" y="90" width="240" height="40" rx="9" fill="#1f3b57"/>
+<path d="M56 120h240v10h-240Z" fill="#1f3b57"/>
+<text x="70" y="116" font-size="17" font-weight="700" fill="#fff" font-family="Segoe UI, sans-serif">departments</text>
+<text x="70" y="151" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">department_id · PK</text>
+<text x="70" y="173" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">code · UQ</text>
+<text x="70" y="195" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">name</text>
+<rect x="386" y="90" width="240" height="185" rx="9" fill="#fff" stroke="#bdcada"/>
+<rect x="386" y="90" width="240" height="40" rx="9" fill="#1f3b57"/>
+<path d="M386 120h240v10h-240Z" fill="#1f3b57"/>
+<text x="400" y="116" font-size="17" font-weight="700" fill="#fff" font-family="Segoe UI, sans-serif">courses</text>
+<text x="400" y="151" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">course_id · PK</text>
+<text x="400" y="173" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">department_id · FK, NULL</text>
+<text x="400" y="195" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">code</text>
+<text x="400" y="217" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">title</text>
+<text x="400" y="239" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">credits</text>
+<text x="400" y="261" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">tuition_fee</text>
+<rect x="56" y="354" width="240" height="141" rx="9" fill="#fff" stroke="#bdcada"/>
+<rect x="56" y="354" width="240" height="40" rx="9" fill="#1f3b57"/>
+<path d="M56 384h240v10h-240Z" fill="#1f3b57"/>
+<text x="70" y="380" font-size="17" font-weight="700" fill="#fff" font-family="Segoe UI, sans-serif">teachers</text>
+<text x="70" y="415" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">teacher_id · PK</text>
+<text x="70" y="437" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">department_id · FK</text>
+<text x="70" y="459" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">full_name</text>
+<text x="70" y="481" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">email · UQ</text>
+<rect x="386" y="354" width="240" height="141" rx="9" fill="#fff" stroke="#bdcada"/>
+<rect x="386" y="354" width="240" height="40" rx="9" fill="#1f3b57"/>
+<path d="M386 384h240v10h-240Z" fill="#1f3b57"/>
+<text x="400" y="380" font-size="17" font-weight="700" fill="#fff" font-family="Segoe UI, sans-serif">students</text>
+<text x="400" y="415" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">student_id · PK</text>
+<text x="400" y="437" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">last_name</text>
+<text x="400" y="459" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">first_name</text>
+<text x="400" y="481" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">group_code</text>
+<rect x="760" y="226" width="240" height="163" rx="9" fill="#fff" stroke="#bdcada"/>
+<rect x="760" y="226" width="240" height="40" rx="9" fill="#1f3b57"/>
+<path d="M760 256h240v10h-240Z" fill="#1f3b57"/>
+<text x="774" y="252" font-size="17" font-weight="700" fill="#fff" font-family="Segoe UI, sans-serif">enrollments</text>
+<text x="774" y="287" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">student_id · PK, FK</text>
+<text x="774" y="309" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">course_id · PK, FK</text>
+<text x="774" y="331" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">enrolled_on</text>
+<text x="774" y="353" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">status</text>
+<text x="774" y="375" font-size="14" fill="#23374b" font-family="Segoe UI, sans-serif">grade</text>
+<polyline points="296,133 386,133" fill="none" stroke="#42627d" stroke-width="2"/>
+<line x1="303" y1="127" x2="303" y2="139" stroke="#42627d" stroke-width="2"/>
+<circle cx="315" cy="133" r="4" fill="#f4f7fb" stroke="#42627d" stroke-width="2"/>
+<line x1="375" y1="133" x2="386" y2="139" stroke="#42627d" stroke-width="2"/>
+<line x1="375" y1="133" x2="386" y2="127" stroke="#42627d" stroke-width="2"/>
+<circle cx="367" cy="133" r="4" fill="#f4f7fb" stroke="#42627d" stroke-width="2"/>
+<text x="306" y="124" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">0..1</text>
+<text x="351" y="124" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">0..N</text>
+<polyline points="172,209 172,354" fill="none" stroke="#42627d" stroke-width="2"/>
+<line x1="178" y1="216" x2="166" y2="216" stroke="#42627d" stroke-width="2"/>
+<line x1="172" y1="343" x2="166" y2="354" stroke="#42627d" stroke-width="2"/>
+<line x1="172" y1="343" x2="178" y2="354" stroke="#42627d" stroke-width="2"/>
+<circle cx="172" cy="335" r="4" fill="#f4f7fb" stroke="#42627d" stroke-width="2"/>
+<text x="182" y="230" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">1</text>
+<text x="182" y="345" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">0..N</text>
+<polyline points="626,167 693,167 693,264 760,264" fill="none" stroke="#42627d" stroke-width="2"/>
+<line x1="633" y1="161" x2="633" y2="173" stroke="#42627d" stroke-width="2"/>
+<line x1="749" y1="264" x2="760" y2="270" stroke="#42627d" stroke-width="2"/>
+<line x1="749" y1="264" x2="760" y2="258" stroke="#42627d" stroke-width="2"/>
+<circle cx="741" cy="264" r="4" fill="#f4f7fb" stroke="#42627d" stroke-width="2"/>
+<text x="636" y="158" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">1</text>
+<text x="725" y="255" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">0..N</text>
+<polyline points="626,400 693,400 693,341 760,341" fill="none" stroke="#42627d" stroke-width="2"/>
+<line x1="633" y1="394" x2="633" y2="406" stroke="#42627d" stroke-width="2"/>
+<line x1="749" y1="341" x2="760" y2="347" stroke="#42627d" stroke-width="2"/>
+<line x1="749" y1="341" x2="760" y2="335" stroke="#42627d" stroke-width="2"/>
+<circle cx="741" cy="341" r="4" fill="#f4f7fb" stroke="#42627d" stroke-width="2"/>
+<text x="636" y="391" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">1</text>
+<text x="725" y="332" font-size="12" font-weight="700" fill="#254966" font-family="Segoe UI, sans-serif">0..N</text>
+</svg>

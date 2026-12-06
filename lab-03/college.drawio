@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Концептуальна модель журналу коледжу">
+    <mxGraphModel page="1" pageWidth="1056" pageHeight="565">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="departments" value="&lt;b&gt;Підрозділ&lt;/b&gt;&lt;br&gt;&lt;br&gt;ID · PK&lt;br&gt;код · ключ&lt;br&gt;назва" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#e9f1f8;strokeColor=#42627d;">
+          <mxGeometry as="geometry" x="56" y="90" width="240" height="119" />
+        </mxCell>
+        <mxCell id="courses" value="&lt;b&gt;Курс&lt;/b&gt;&lt;br&gt;&lt;br&gt;ID · PK&lt;br&gt;код&lt;br&gt;назва&lt;br&gt;кредити&lt;br&gt;плата" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#e9f1f8;strokeColor=#42627d;">
+          <mxGeometry as="geometry" x="386" y="90" width="240" height="163" />
+        </mxCell>
+        <mxCell id="teachers" value="&lt;b&gt;Викладач&lt;/b&gt;&lt;br&gt;&lt;br&gt;ID · PK&lt;br&gt;ПІБ&lt;br&gt;електронна пошта · ключ" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#e9f1f8;strokeColor=#42627d;">
+          <mxGeometry as="geometry" x="56" y="354" width="240" height="119" />
+        </mxCell>
+        <mxCell id="students" value="&lt;b&gt;Студент&lt;/b&gt;&lt;br&gt;&lt;br&gt;номер · PK&lt;br&gt;прізвище&lt;br&gt;ім’я&lt;br&gt;група" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#e9f1f8;strokeColor=#42627d;">
+          <mxGeometry as="geometry" x="386" y="354" width="240" height="141" />
+        </mxCell>
+        <mxCell id="enrollments" value="&lt;b&gt;Реєстрація&lt;/b&gt;&lt;br&gt;&lt;br&gt;студент + курс · PK&lt;br&gt;дата&lt;br&gt;стан&lt;br&gt;оцінка" vertex="1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;spacingLeft=14;fillColor=#e9f1f8;strokeColor=#42627d;">
+          <mxGeometry as="geometry" x="760" y="226" width="240" height="141" />
+        </mxCell>
+        <mxCell id="edge-1" value="0..1 : 0..N" edge="1" parent="1" source="departments" target="courses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;html=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-2" value="1 : 0..N" edge="1" parent="1" source="departments" target="teachers" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;html=1;">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="edge-3" value="1 : 0..N" edge="1" parent="1" source="courses" target="enrollments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;html=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="693" y="167" />
+              <mxPoint x="693" y="264" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-4" value="1 : 0..N" edge="1" parent="1" source="students" target="enrollments" style="edgeStyle=orthogonalEdgeStyle;rounded=0;startArrow=ERmandOne;endArrow=ERzeroToMany;html=1;">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="693" y="400" />
+              <mxPoint x="693" y="341" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
